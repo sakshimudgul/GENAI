@@ -1,0 +1,9 @@
+#   Required Packages
+ 
+ 
+ langchain
+#  langchain-genai
+ langchain-openai
+ langchain-google-genai
+ langchain-anthropic
+ dotenv
