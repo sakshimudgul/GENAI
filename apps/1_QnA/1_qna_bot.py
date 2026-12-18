@@ -3,7 +3,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 from langchain_google_genai import ChatGoogleGenerativeAI
-llm = ChatGoogleGenerativeAI( model = "gemini-3.8-flash")
+llm = ChatGoogleGenerativeAI( model = "gemini-3.5-flash-lite")
 
 st.title("AskBuddy - AI QnA Bot")
 st.markdown("My QnA Bot with Langchain and Google Gemini !")
