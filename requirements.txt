@@ -8,3 +8,7 @@
  langchain-anthropic
  langchain-huggingface
  dotenv
+streamlit
+# install package
+langchain-ollama
+langchain-groq
