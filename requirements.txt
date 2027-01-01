@@ -12,3 +12,5 @@ streamlit
 # install package
 langchain-ollama
 langchain-groq
+
+langchain-tavily
